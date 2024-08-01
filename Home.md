@@ -1,6 +1,6 @@
 
 ### **Blog Website with CRUD Operations**
-February 2024 - March 2024
+Feb 2024 - Feb 2024
 
 During this period, I developed a comprehensive blog website leveraging the power of the MERN stack—MongoDB, Express.js, React, and Node.js. This project features distinct admin and user panels, ensuring seamless and intuitive content management.
 
